@@ -1,0 +1,1 @@
+[mais](https://github.com/ADyukin/Project/wiki/main_server_client)

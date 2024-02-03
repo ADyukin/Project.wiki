@@ -1,8 +1,8 @@
-# Проект до дисциплине технологии программирования
-![image](https://github.com/ADyukin/Project/assets/145436629/9ab4ff85-cfa5-436e-a22c-65ba83c63c99)
+# Проект до дисциплине технологии программирования: склад Prostor
+![image](https://github.com/ADyukin/Project/assets/145436629/c940f233-cb1d-4840-9fa3-13286503cc45)
 
 ## Участники
-Дюкин Андрей
+[Дюкин Андрей](https://github.com/ADyukin)
 
 [Заитов Ильшат](https://github.com/Ilshat54)
 
